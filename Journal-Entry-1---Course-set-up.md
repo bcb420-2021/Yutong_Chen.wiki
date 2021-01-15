@@ -1,6 +1,6 @@
 
 
-Journal 1: Course Set Up
+Entry 1: Course Set Up
 =======
 
 ### My activity
