@@ -1,1 +1,3 @@
 Welcome to Yutong Chen's wiki!
+
+Journal entry 1: [Course set up](https://github.com/bcb420-2021/Yutong_Chen/wiki/Journal-Entry-1---Course-set-up)
