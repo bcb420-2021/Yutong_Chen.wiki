@@ -26,6 +26,6 @@ Entry 4: Assignment 3
 
 ### Conclusion and outlook
 * This is the end of this huge assignment. I am really happy with the result since it not only supports the original paper but also provides several hints for other related diseases. These two genes are really potential in the cancer treatment field as effective targets and I am willing to do further research on such a topic. 
-* Link to the assignment [Rmarkdown](https://github.com/bcb420-2021/Yutong_Chen/blob/main/BCB420_A2.Rmd)
-* Link to the assignment [Notebook html](https://rpubs.com/tracyt1117/bcb420_a2)
+* Link to the assignment [Rmarkdown](https://github.com/bcb420-2021/Yutong_Chen/blob/main/BCB420_A3.Rmd)
+* Link to the assignment [Notebook html](https://rpubs.com/tracyt1117/bcb420_a3)
 
